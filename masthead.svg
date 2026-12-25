@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Harsh Tayde — GitHub Profile Masthead</title>
+  <desc id="desc">Monochrome black-and-white editorial masthead for Harsh Tayde, Web and Java developer at Bosscoder School of Technology.</desc>
+
+  <defs>
+    <pattern id="subtle-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#141414" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Deep matte ink background -->
+  <rect width="1200" height="280" fill="#0a0a0a"/>
+
+  <!-- Subtle architectural grid inside hero band -->
+  <rect x="16" y="54" width="1168" height="172" fill="url(#subtle-grid)"/>
+
+  <!-- Editorial outer frame & internal hairlines -->
+  <rect x="16" y="16" width="1168" height="248" fill="none" stroke="#2a2a2a" stroke-width="1"/>
+  <line x1="16" y1="54" x2="1184" y2="54" stroke="#2a2a2a" stroke-width="1"/>
+  <line x1="16" y1="226" x2="1184" y2="226" stroke="#2a2a2a" stroke-width="1"/>
+
+  <!-- Vertical column dividers in top & bottom strips -->
+  <line x1="360" y1="16" x2="360" y2="54" stroke="#2a2a2a" stroke-width="1"/>
+  <line x1="840" y1="16" x2="840" y2="54" stroke="#2a2a2a" stroke-width="1"/>
+  <line x1="780" y1="226" x2="780" y2="264" stroke="#2a2a2a" stroke-width="1"/>
+
+  <!-- Corner registration ticks -->
+  <g stroke="#525252" stroke-width="1">
+    <line x1="8" y1="16" x2="16" y2="16"/>
+    <line x1="16" y1="8" x2="16" y2="16"/>
+
+    <line x1="1184" y1="16" x2="1192" y2="16"/>
+    <line x1="1184" y1="8" x2="1184" y2="16"/>
+
+    <line x1="8" y1="264" x2="16" y2="264"/>
+    <line x1="16" y1="264" x2="16" y2="272"/>
+
+    <line x1="1184" y1="264" x2="1192" y2="264"/>
+    <line x1="1184" y1="264" x2="1184" y2="272"/>
+  </g>
+
+  <!-- Subtle left/right side ruler ticks -->
+  <g stroke="#333333" stroke-width="1">
+    <line x1="16" y1="140" x2="32" y2="140"/>
+    <line x1="1168" y1="140" x2="1184" y2="140"/>
+    <line x1="16" y1="97" x2="24" y2="97"/>
+    <line x1="16" y1="183" x2="24" y2="183"/>
+    <line x1="1176" y1="97" x2="1184" y2="97"/>
+    <line x1="1176" y1="183" x2="1184" y2="183"/>
+  </g>
+
+  <!-- Top metadata bar -->
+  <text x="40" y="39" fill="#a3a3a3" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.4">NO. 01 &#183; CODE ARCHIVE</text>
+  <text x="600" y="39" fill="#737373" text-anchor="middle" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.8">GITHUB.COM/HARSHTAYDE68-CYBER</text>
+  <text x="1160" y="39" fill="#a3a3a3" text-anchor="end" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.4">EST. 2026 &#183; INDIA</text>
+
+  <!-- Accent hairline rule above display title -->
+  <line x1="572" y1="84" x2="628" y2="84" stroke="#f5f5f5" stroke-width="1.5"/>
+
+  <!-- Main editorial serif masthead title (x=607 compensates for trailing letter-spacing) -->
+  <text x="607" y="158" fill="#f5f5f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="400" letter-spacing="14">HARSH TAYDE</text>
+
+  <!-- Clean sans-serif descriptor -->
+  <text x="602" y="198" fill="#a3a3a3" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="4.2">WEB &amp; JAVA DEVELOPER &#160;&#8212;&#160; BOSSCODER SCHOOL OF TECHNOLOGY</text>
+
+  <!-- Bottom index strip -->
+  <text x="40" y="249" fill="#737373" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2">01 / SELECTED WORKS&#160;&#160;&#183;&#160;&#160;02 / PRACTICE&#160;&#160;&#183;&#160;&#160;03 / ARCHIVE</text>
+
+  <!-- Status indicator on bottom right (aligned to x=1160 right margin) -->
+  <rect x="973" y="241.5" width="7" height="7" fill="#f5f5f5"/>
+  <text x="1160" y="249" fill="#e5e5e5" text-anchor="end" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2">OPEN TO COLLABORATE</text>
+</svg>
