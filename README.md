@@ -60,8 +60,8 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harshtayde68-cyber&show_icons=true&include_all_commits=true&bg_color=0a0a0a&title_color=f5f5f5&icon_color=a3a3a3&text_color=d4d4d4&border_color=262626&cache_seconds=86400" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshtayde68-cyber&layout=compact&langs_count=6&bg_color=0a0a0a&title_color=f5f5f5&text_color=d4d4d4&border_color=262626&cache_seconds=86400" alt="Most Used Languages" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshtayde68-cyber&theme=github_dark" alt="GitHub Stats" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshtayde68-cyber&theme=github_dark" alt="Most Used Languages" />
 </p>
 
 <br/>
