@@ -68,10 +68,6 @@
 
 ---
 
-### `04 / CONTRIBUTION MATRIX`
-
----
-
 <p align="center">
   <sub><strong>HARSH TAYDE</strong> &nbsp;·&nbsp; <a href="https://harsh-tayde.web.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/harsh-tayde-b351b2410/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:harshtayde68@gmail.com">harshtayde68@gmail.com</a></sub>
 </p>
